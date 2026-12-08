@@ -9,7 +9,7 @@ description = "A LangGraph personal assistant with durable tasks and human appro
 requires-python = ">=3.11"
 dependencies = [
   "fastapi>=0.115,<0.140", "uvicorn[standard]>=0.30,<0.35",
-  "sqlmodel>=0.0.21,<0.1", "aiosqlite>=0.20,<0.22",
+  "sqlmodel>=0.0.21,<0.1", "sqlalchemy[asyncio]>=2.0.14,<2.1", "aiosqlite>=0.20,<0.22",
   "langchain-core>=1,<2", "langchain-google-genai>=4,<5", "langgraph>=1,<2",
   "google-genai>=1,<2", "python-dotenv>=1,<2",
   "google-api-python-client>=2.130,<3", "google-auth-httplib2>=0.2,<0.3",
