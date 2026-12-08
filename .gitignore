@@ -1,0 +1,23 @@
+# Local environments and generated packages
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+.DS_Store
+# Local profiles, credentials, database and preview images
+data/*
+!data/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+# Frontend build output
+frontend/node_modules/
+frontend/dist/
+
+frontend/extension-dist/
+
+# Generated distributable archives
+*.zip
